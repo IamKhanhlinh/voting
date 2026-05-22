@@ -13,7 +13,7 @@ In many university clubs and local communities, paper-based or centralized digit
 Contract link:  https://stellar.expert/explorer/testnet/contract/CBTM47VGFFMHFXZLMNQQOVJTJB234CW6KRU56GLWHQIV34DATXJAWZN4
 
 Contract's screenshot:
-![Contract Interactions](Paste-your-image-link-here-using-CTRL+V)
+<img width="1920" height="1080" alt="deploy" src="https://github.com/user-attachments/assets/c7978cee-6e2e-4205-b7c0-ba6a21600cf9" />
 
 # Future scopes
 - Build a user-friendly Frontend (UI) using React.js and connect it with Freighter wallet.
